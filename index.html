@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Century Music Empire</title>
+  <style>
+    :root{
+      --black:#000;
+      --gold:#d4af37;
+      --white:#fff;
+    }
+    *{box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+    body{margin:0;background:var(--black);color:var(--white)}
+    a{color:var(--gold);text-decoration:none}
+    header{padding:20px;text-align:center;border-bottom:1px solid #222}
+    header img{width:120px}
+    nav a{margin:0 15px;font-weight:bold}
+    section{padding:60px 20px;max-width:1200px;margin:auto}
+    h1,h2,h3{color:var(--gold);text-transform:uppercase}
+    .hero{text-align:center}
+    .hero img{max-width:300px;border-radius:10px}
+    .btn{display:inline-block;margin:10px;padding:12px 25px;border:1px solid var(--gold);color:var(--gold)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+    .card{background:#111;padding:20px;border-radius:10px}
+    .card img{width:100%;border-radius:10px}
+    footer{background:#111;padding:30px;text-align:center}
+    input,select,textarea{width:100%;padding:10px;margin:8px 0;background:#000;border:1px solid #333;color:#fff}
+    iframe{width:100%;border:0}
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="/mnt/data/CENTURY LOGO.png" alt="Century Music Empire Logo" />
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#artists">Artists</a>
+    <a href="#releases">Releases</a>
+    <a href="#store">Store</a>
+    <a href="#studio">Studio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h1>Century Music Empire</h1>
+  <p>Putting Music To Another Level</p>
+  <img src="/mnt/data/KIM C UG MAIN ARTIST.PNG" alt="Kim C UG" />
+  <h2>KIM C UG</h2>
+  <p>Main Artist • Co‑Founder • Producer</p>
+  <p>Ugandan Afro‑beat & Dancehall artist inspired by Mowzey Radio.</p>
+  <a class="btn" href="#artists">View Artist Profile</a>
+  <a class="btn" href="#music">Listen Now</a>
+</section>
+
+<section id="music">
+  <h2>Music Player</h2>
+  <iframe height="380" src="https://open.spotify.com/embed"></iframe>
+</section>
+
+<section id="artists">
+  <h2>Label Artists</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="/mnt/data/KIM C UG MAIN ARTIST.PNG" />
+      <h3>Kim C UG</h3>
+      <p>Main Artist / Producer</p>
+    </div>
+  </div>
+</section>
+
+<section id="releases">
+  <h2>Releases</h2>
+  <div class="grid">
+    <div class="card"><h3>Latest Releases</h3><p>Streaming on 150+ platforms</p></div>
+    <div class="card"><h3>Coming Soon</h3><p>New projects loading…</p></div>
+  </div>
+</section>
+
+<section id="store">
+  <h2>Store</h2>
+  <div class="grid">
+    <div class="card"><h3>Merchandise</h3><p>T‑shirts, Caps, Mugs</p></div>
+    <div class="card"><h3>Beats & Songs</h3><p>UGX 150,000 – 2,000,000</p></div>
+    <div class="card"><h3>Equipment</h3><p>Studio sound cards & gear</p></div>
+  </div>
+</section>
+
+<section id="studio">
+  <h2>Sound Box Records Studio</h2>
+  <img src="/mnt/data/SOUND BOX RECORDS STUDIO.JPG" style="max-width:100%;border-radius:10px" />
+  <p>Konge Upper Poster Road</p>
+  <ul>
+    <li>Recording</li>
+    <li>Mixing & Mastering</li>
+    <li>Production Lessons</li>
+    <li>Vocal Training</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact & Booking</h2>
+  <form>
+    <input type="text" placeholder="Full Name" required />
+    <input type="email" placeholder="Email" required />
+    <input type="tel" placeholder="Phone Number" required />
+    <textarea placeholder="Message"></textarea>
+    <button class="btn" type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>📍 Konge Upper Poster Road – Sound Box Records</p>
+  <p>📞 0757289272 | 0702838224</p>
+  <p>✉ info.centurylabel@centurymusicempire.com</p>
+  <iframe height="250" src="https://maps.google.com/maps?q=Konge%20Upper%20Poster%20Road&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+  <p>© Century Music Empire</p>
+</footer>
+
+</body>
+</html>
